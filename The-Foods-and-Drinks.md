@@ -7,10 +7,8 @@ The next section will tell you all about the food items.
 ### Cinder Foods
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134308070185504808/image.png)
 * Requires **Create** to be installed.
-* Cinder Bread is made by cooking Cinder Dough. Cinder Dough is made by washing Cinder Flour (from **Create**).
-* Cinder Bread provides a moderate amount of nutrition and saturation, but also gives Hunger II for 15 seconds.
-* Caldera Rolls are made by either spouting 250mb of lava on Cinder Bread, or by crafting a lava bucket with Cinder Bread.
-* Caldera Rolls provide a decent amount of nutrition and saturation, and also gives Fire Resistance and Hunger III for 15 seconds.
+* Cinder Bread is made by cooking Cinder Dough. Cinder Dough is made by washing Cinder Flour (from **Create**). Cinder Bread provides a moderate amount of nutrition and saturation, but also gives Hunger II for 15 seconds.
+* Caldera Rolls are made by either spouting 250mb of lava on Cinder Bread, or by crafting a lava bucket with Cinder Bread. Caldera Rolls provide a decent amount of nutrition and saturation, and also gives Fire Resistance and Hunger III for 15 seconds.
 
 ### Smoothies
 > _This includes all smoothies._
@@ -19,12 +17,12 @@ The next section will tell you all about the food items.
 * All smoothies require **Neapolitan** to be installed.
 * Made by combining 4 Glass Bottles, Ice Cubes, a Honey Bottle, some `forge:milk`, and two fruits or berries. Makes 4 smoothies.
 * All smoothies provide a small amount of nutrition and saturation.
-* Sweet Berry Smoothie provides 10 seconds of Resistance.
-* Glow Berry Smoothie provides 20 seconds of Glowing and Night Vision.
-* Mulberry Smoothie provides 5 seconds of Regeneration II. Requires **Upgrade Aquatic**.
-* Foul Berry Smoothie provides 20 seconds of Foul Taste. Requires **Autumnity**.
-* Cherry Smoothie provides 30 seconds of Serenity. Requires **Environmental**.
-* Passionfruit Smoothie provides 15 seconds of Spitting. Requires **Atmospheric**.
+* Sweet Berry Smoothie provides 10 seconds of Resistance. Made with Sweet Berries.
+* Glow Berry Smoothie provides 20 seconds of Glowing and Night Vision. Made with Glow Berries.
+* Mulberry Smoothie provides 5 seconds of Regeneration II. Made with a Mulberry. Requires **Upgrade Aquatic**.
+* Foul Berry Smoothie provides 20 seconds of Foul Taste. Requires **Autumnity**. Made with Foul Berries.
+* Cherry Smoothie provides 30 seconds of Serenity. Requires **Environmental**. Made with Cherries.
+* Passionfruit Smoothie provides 15 seconds of Spitting. Requires **Atmospheric**. Made with Passionfruit.
 
 ### Flavored Milks
 > _This includes all milks._
