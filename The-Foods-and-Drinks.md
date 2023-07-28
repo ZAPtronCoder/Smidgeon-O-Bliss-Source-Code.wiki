@@ -1,5 +1,5 @@
-# What do you mean by this?
-I am filling gaps with foods; as in adding little items that tie mods together, or adding items that fill in a little gap for foods. This could range from adding a new type of bread, to adding a nice little set of items, to adding a bunch of miscellaneous foods and drinks!
+# Why all these foods?
+I didn't just want the mod to add recipes, I wanted it to have it's own little bits of content.
 
 The next section will tell you all about the food items.
 ***
