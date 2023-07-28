@@ -19,10 +19,10 @@ The next section will tell you all about the food items.
 * All smoothies provide a small amount of nutrition and saturation.
 * Sweet Berry Smoothie provides 10 seconds of Resistance. Made with Sweet Berries.
 * Glow Berry Smoothie provides 20 seconds of Glowing and Night Vision. Made with Glow Berries.
-* Mulberry Smoothie provides 5 seconds of Regeneration II. Made with a Mulberry. Requires **Upgrade Aquatic**.
-* Foul Berry Smoothie provides 20 seconds of Foul Taste. Requires **Autumnity**. Made with Foul Berries.
-* Cherry Smoothie provides 30 seconds of Serenity. Requires **Environmental**. Made with Cherries.
-* Passionfruit Smoothie provides 15 seconds of Spitting. Requires **Atmospheric**. Made with Passionfruit.
+* Mulberry Smoothie provides 5 seconds of Regeneration II. Made with Mulberry. Requires **Upgrade Aquatic** to be installed.
+* Foul Berry Smoothie provides 20 seconds of Foul Taste. Made with Foul Berries. Requires **Autumnity** to be installed.
+* Cherry Smoothie provides 30 seconds of Serenity. Made with Cherries. Requires **Environmental** to be installed.
+* Passionfruit Smoothie provides 15 seconds of Spitting. Made with Passionfruit. Requires **Atmospheric** to be installed.
 
 ### Flavored Milks
 > _This includes all milks._
