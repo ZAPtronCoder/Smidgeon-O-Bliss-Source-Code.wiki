@@ -12,7 +12,7 @@ Below are the following instances of integration that I added between mods.
 ### Create X TeamAbnormals Mods
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134338283107778640/image.png)
 * Makes it so that Aloe Gel (**Atmosphere**), Mulberry Jam (**Upgrade Aquatic**), and Sap/Syrup (**Autumnity**) can be processed via **Create** machines. Adds fluid forms for all of the things listed previously.
-* Honey Bread (**Buzzier Bees**), Mulberry Bread (**Upgrade Aquatic**), and Maple Bread (**Autumnity**, actually from this mod) are able to be made via **Create** machines.
+* Honey Bread (**Buzzier Bees**), Mulberry Bread (**Upgrade Aquatic**), and Maple Bread (**Autumnity**, actually from this **SoB**) are able to be made via **Create** machines.
 
 ### Create X The Salt
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134340468424065074/image.png)
