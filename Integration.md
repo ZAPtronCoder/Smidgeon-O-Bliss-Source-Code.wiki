@@ -20,4 +20,4 @@ Below are the following instances of integration that I added between mods.
 
 ### Farmer's Delight X Create
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134341318001315850/image.png)
-* Builder's Tea can now be made by cooking two `forge:milk`, `minecraft:leaves`, and Sugar. Can also be made in a **Farmer's Respite** kettle by brewing `forge:milk` and `minecraft:leaves` together.
+* Builder's Tea can now be made by cooking two `forge:milk`, some `minecraft:leaves`, and Sugar. Can also be made in a **Farmer's Respite** kettle by brewing `forge:milk` and `minecraft:leaves` together.
