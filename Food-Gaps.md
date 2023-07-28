@@ -22,3 +22,10 @@ The next section will tell you all about the food items.
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134302422571958322/image.png)
 * All smoothies require **Neapolitan** to be installed.
 * Made by combining 4 bottles, Ice Cubes, honey, milk, and two fruits or berries. Makes 4 smoothies.
+* All smoothies provide a small amount of nutrition and saturation.
+* Sweet Berry Smoothie provides 10 seconds of Resistance.
+* Glow Berry Smoothie provides 20 seconds of Glowing and Night Vision.
+* Mulberry Smoothie provides 5 seconds of Regeneration II. Requires **Upgrade Aquatic**.
+* Foul Berry Smoothie provides 20 seconds of Foul Taste. Requires **Autumnity**.
+* Cherry Smoothie provides 30 seconds of Serenity. Requires **Environmental**.
+* Passionfruit Smoothie provides 15 seconds of Spitting. Requires **Atmospheric**.
