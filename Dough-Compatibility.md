@@ -4,6 +4,7 @@ Dough Compatibility is this mod's claim to fame; it adds additional recipes for 
 The cake recipe is based off of the **Create** mod's recipe for cake, but it extends them to several mods.
 ***
 # Examples:
+## (in the form of in-game screenshots)
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134289282320846930/image.png)
 _The base recipe for the cake, the milk bucket can be swapped out for any item with the `forge:milk` tag._
 
