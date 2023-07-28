@@ -19,7 +19,7 @@ The cake recipe is based off of the **Create** mod's recipe for cake, but it ext
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134296376461762631/image.png)
 > _**Farmer's Delight** cookies, this shows the recipe for the Honey Cookie specifically._
 ***
-# What mods that are compatible?
+# What mods are compatible?
 > _The following mods are effected by this feature._
 * [**Farmer's Delight**](https://legacy.curseforge.com/minecraft/mc-mods/farmers-delight)
 * [**Farmer's Respite**](https://legacy.curseforge.com/minecraft/mc-mods/farmers-respite)
