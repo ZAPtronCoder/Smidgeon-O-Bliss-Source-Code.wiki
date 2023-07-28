@@ -54,3 +54,11 @@ The next section will tell you all about the food items.
 * Lava Top Cocktail is made by cooking Crimson and Warped Fungus, Black Tea Leaves, and Magma Cream. Provides a moderate amount of nutrition and saturation, also provides Nausea for 10 seconds and Fire Resistance and a black tea effect (Caffeinated or Maturity depending on if **Respiteful** is installed) for 2 minutes. Requires **Farmer's Respite** to be installed.
 * Slome Slush is made by crafting a Glass Bottle, two Sugar, four `forge:slimeballs`, and two Ice Cubes. Provides little nutrition, but a massive amount of saturation. Requires **Neapolitan** to be installed. Thank Penut for this.
 * Ambrosia is made by cooking an Enchanted Golden Apple, Apple Cider, Golden Carrot, Honey Bottle, Blaze Powder, and Glowstone Dust. Provides a moderate amount of nutrition and a massive amount of saturation; also provides Resistance X and Regeneration V for 10 seconds, Glowing and Absorption V for 5 minutes, and Fire Resistance for 10 minutes. Requires **Farmer's Delight** to be installed.
+
+### Misc. Foods
+> _Includes all other foods._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134325264315338812/image.png)
+* Propelpearl Caviar is made by crafting three Propelpearls and a bowl. Provides moderate nutrition, also provides Fire Resistance for 1 minute. Requires **Nether's Delight** to be installed.
+* Maple Bread is made by crafting a Syrup Bottle with Bread. Provides a moderate amount of nutrition and saturation. Requires **Autumnity** to be installed.
+* Sticky Buns are made by crafting Holy/Unholy Syrup with Bread. Provides a decent amount of nutrition and saturation, also provides either Regeneration or Strength for 10 seconds. Requires **Malum** to be installed.
