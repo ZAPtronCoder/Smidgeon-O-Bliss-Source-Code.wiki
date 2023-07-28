@@ -17,7 +17,7 @@ The next section will tell you all about the food items.
 
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134302422571958322/image.png)
 * All smoothies require **Neapolitan** to be installed.
-* Made by combining 4 bottles, Ice Cubes, honey, milk, and two fruits or berries. Makes 4 smoothies.
+* Made by combining 4 Glass Bottles, Ice Cubes, a Honey Bottle, a `forge:milk`, and two fruits or berries. Makes 4 smoothies.
 * All smoothies provide a small amount of nutrition and saturation.
 * Sweet Berry Smoothie provides 10 seconds of Resistance.
 * Glow Berry Smoothie provides 20 seconds of Glowing and Night Vision.
@@ -31,8 +31,15 @@ The next section will tell you all about the food items.
 
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134303234199138406/image.png)
 * All milks require **Neapolitan** to be installed.
-* Made by combining 2 bottles, 2 milks, a sugar, and a flavoring (Strawberries, Chocolate Bar, and Dried Vanilla Pod).
+* Made by combining 2 Glass Bottles, 2 `forge:milk`s, Sugar, and a flavoring (Strawberries, Chocolate Bar, and Dried Vanilla Pod).
 * All milks provide a small amount of nutrition and saturation.
 * Chocolate Milk provides 40 seconds of Sugar Rush II.
 * Strawberry Milk provides 5 seconds of Regeneration II.
 * Vanilla Milk provides 20 seconds of Vanilla Scent.
+
+### Various Teas
+> _This includes all the teas._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134308631643422800/image.png)
+* Boba Tea is made by cooking `forge:milk` and two `sob:boba_pearls`. Boba Tea provides 2 minutes of Comfort and Resistance. Requires **Farmer's Delight** to be installed.
+* Duality Tea is made by cooking both Soulwood and Runewood leaves, Unholy and Holy Syrups, and `forge:milk`. Provides moderate amounts of nutrition, and also provides 20 seconds of Strength and Regeneration. Requires both **Farmer's Delight** and **Malum** to be installed.
