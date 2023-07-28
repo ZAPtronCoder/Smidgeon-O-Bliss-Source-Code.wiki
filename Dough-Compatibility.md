@@ -21,11 +21,11 @@ The cake recipe is based off of the **Create** mod's recipe for cake, but it ext
 ***
 # What mods that are compatible?
 The following mods are effected by this feature:
-* **[Farmer's Delight](https://legacy.curseforge.com/minecraft/mc-mods/farmers-delight)**
-* **[Farmer's Respite](https://legacy.curseforge.com/minecraft/mc-mods/farmers-respite)**
-* **[Respiteful](https://legacy.curseforge.com/minecraft/mc-mods/respiteful)**
-* [Bundled Delight](https://legacy.curseforge.com/minecraft/mc-mods/bundled-delight)
-* [Abnormals Delight](https://legacy.curseforge.com/minecraft/mc-mods/abnormals-delight)
-* [Neapolitan](https://legacy.curseforge.com/minecraft/mc-mods/neapolitan)
-* [Peculiars](https://legacy.curseforge.com/minecraft/mc-mods/peculiars)
-* [Seasonals](https://legacy.curseforge.com/minecraft/mc-mods/seasonals)
+* [**Farmer's Delight**](https://legacy.curseforge.com/minecraft/mc-mods/farmers-delight)
+* [**Farmer's Respite**](https://legacy.curseforge.com/minecraft/mc-mods/farmers-respite)
+* [**Respiteful**](https://legacy.curseforge.com/minecraft/mc-mods/respiteful)
+* [**Bundled Delight**](https://legacy.curseforge.com/minecraft/mc-mods/bundled-delight)
+* [**Abnormals Delight**](https://legacy.curseforge.com/minecraft/mc-mods/abnormals-delight)
+* [**Neapolitan**](https://legacy.curseforge.com/minecraft/mc-mods/neapolitan)
+* [**Peculiars**](https://legacy.curseforge.com/minecraft/mc-mods/peculiars)
+* [**Seasonals**](https://legacy.curseforge.com/minecraft/mc-mods/seasonals)
