@@ -1,0 +1,14 @@
+# What is Dough Compatibility?
+Dough Compatibility is this mod's claim to fame; it adds additional recipes for most mods' cakes and cookies. It makes them able to be made with dough (anything with the tag of `forge:dough/wheat`).
+
+The cake recipe is based off of the **Create** mod's recipe for cake, but it extends them to several mods.
+
+# Examples:
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134289282320846930/image.png)
+_The base recipe for the cake, the milk bucket can be swapped out for any item with the `forge:milk` tag._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134290362391863317/image.png)
+_Compat for **Neapolitan** cakes, in this example, it shows the recipe for the Banana Cake._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134291606778941480/image.png)
+_Compat for **Farmer's Respite**'s Coffee Cake, also works for **Respiteful**'s cakes as well._
