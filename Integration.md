@@ -2,6 +2,7 @@
 I see mods that don't work together, and I make them do special things.
 
 Below are the following instances of integration that I added between mods.
+***
 # All integration
 ### Create X Malum
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134337778818224148/image.png)
