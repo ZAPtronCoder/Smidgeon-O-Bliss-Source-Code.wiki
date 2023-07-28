@@ -17,7 +17,7 @@ The next section will tell you all about the food items.
 
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134302422571958322/image.png)
 * All smoothies require **Neapolitan** to be installed.
-* Made by combining 4 Glass Bottles, Ice Cubes, a Honey Bottle, a `forge:milk`, and two fruits or berries. Makes 4 smoothies.
+* Made by combining 4 Glass Bottles, Ice Cubes, a Honey Bottle, some `forge:milk`, and two fruits or berries. Makes 4 smoothies.
 * All smoothies provide a small amount of nutrition and saturation.
 * Sweet Berry Smoothie provides 10 seconds of Resistance.
 * Glow Berry Smoothie provides 20 seconds of Glowing and Night Vision.
