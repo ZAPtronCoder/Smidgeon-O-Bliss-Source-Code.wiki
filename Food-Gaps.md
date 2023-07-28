@@ -45,3 +45,12 @@ The next section will tell you all about the food items.
 * Duality Tea is made by cooking both Soulwood and Runewood leaves, Unholy and Holy Syrups, and `forge:milk`. Provides moderate amounts of nutrition, and also provides 20 seconds of Strength and Regeneration. Requires both **Farmer's Delight** and **Malum** to be installed.
 * Nether Nectar is made by cooking `forge:milk`, Propelpearls, Yellow Tea, and Magma Cream. Provides Fire Resistance and a yellow tea effect (Resistance or Tenacity depending on if **Respiteful** is installed) for 1 minute 30 seconds. Requires **Farmer's Respite** and **Nether's Delight** to be installed.
 * Aloe Tea is made by cooking two Aloe Leaves, Green Tea Leaves, and Sugar. Provides Relief and a green tea effect (Haste or Vitality depending on if **Respiteful** is installed) for 2 minutes. Requires **Farmer's Respite** and **Atmospheric** to be installed.
+
+### Misc. Drinks
+> _Includes all other drinks._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134316456981561425/image.png)
+* Vanilla Passion Soda is made by cooking Sugar, Dried Vanilla Pods, and two Passionfruits. Provides Vanilla Scent for 1 minute and Spitting for 15 seconds. Requires **Farmer's Delight**, **Neapolitan**, and **Atmospheric** to be installed.
+* Lava Top Cocktail is made by cooking Crimson and Warped Fungus, Black Tea Leaves, and Magma Cream. Provides a moderate amount of nutrition and saturation, also provides Nausea for 10 seconds and Fire Resistance and a black tea effect (Caffeinated or Maturity depending on if **Respiteful** is installed) for 2 minutes. Requires **Farmer's Respite** to be installed.
+* Slome Slush is made by crafting a Glass Bottle, two Sugar, four `forge:slimeballs`, and two Ice Cubes. Provides little nutrition, but a massive amount of saturation. Requires **Neapolitan** to be installed. Thank Penut for this.
+* Ambrosia is made by cooking an Enchanted Golden Apple, Apple Cider, Golden Carrot, Honey Bottle, Blaze Powder, and Glowstone Dust. Provides a moderate amount of nutrition and a massive amount of saturation; also provides Resistance X and Regeneration V for 10 seconds, Glowing and Absorption V for 5 minutes, and Fire Resistance for 10 minutes. Requires **Farmer's Delight** to be installed.
