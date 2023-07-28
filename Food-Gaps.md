@@ -12,10 +12,6 @@ The next section will tell you all about the food items.
 * Caldera Rolls are made by either spouting 250mb of lava on Cinder Bread, or by crafting a lava bucket with Cinder Bread.
 * Caldera Rolls provide a decent amount of nutrition and saturation, and also gives Fire Resistance and Hunger III for 15 seconds.
 
-* Requires **Create** to be installed.
-* Made by either spouting 250mb of lava on Cinder Bread, or by crafting a lava bucket with Cinder Bread.
-* Provides a decent amount of nutrition and saturation, and also gives Fire Resistance and Hunger III for 15 seconds.
-
 ### Smoothies
 > _This includes all smoothies._
 
