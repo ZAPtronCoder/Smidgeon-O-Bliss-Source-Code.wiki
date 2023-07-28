@@ -18,6 +18,7 @@ The next section will tell you all about the food items.
 
 ### Smoothies
 > _This includes all smoothies._
+
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134302422571958322/image.png)
 * All smoothies require **Neapolitan** to be installed.
 * Made by combining 4 bottles, Ice Cubes, honey, milk, and two fruits or berries. Makes 4 smoothies.
