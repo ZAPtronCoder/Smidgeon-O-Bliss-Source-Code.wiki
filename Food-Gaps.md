@@ -5,7 +5,7 @@ The next section will tell you all about the food items.
 ***
 # All foods
 ### Cinder Foods
-![](https://cdn.discordapp.com/attachments/1099419600870977746/1134300481108316291/image.png)![](https://cdn.discordapp.com/attachments/1099419600870977746/1134301581857271879/image.png)
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134308070185504808/image.png)
 * Requires **Create** to be installed.
 * Cinder Bread is made by cooking Cinder Dough. Cinder Dough is made by washing Cinder Flour (from **Create**).
 * Cinder Bread provides a moderate amount of nutrition and saturation, but also gives Hunger II for 15 seconds.
