@@ -15,5 +15,8 @@ The cake recipe is based off of the **Create** mod's recipe for cake, but it ext
 
 ![](https://cdn.discordapp.com/attachments/1099419600870977746/1134293061321625700/image.png)
 > _Just some basic cookies, with a new recipe._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134296376461762631/image.png)
+> _**Farmer's Delight** cookies, this shows the recipe for the Honey Cookie specifically._
 ***
 # What mods that are compatible?
