@@ -29,3 +29,14 @@ The next section will tell you all about the food items.
 * Foul Berry Smoothie provides 20 seconds of Foul Taste. Requires **Autumnity**.
 * Cherry Smoothie provides 30 seconds of Serenity. Requires **Environmental**.
 * Passionfruit Smoothie provides 15 seconds of Spitting. Requires **Atmospheric**.
+
+### Flavored Milks
+> _This includes all milks._
+
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134303234199138406/image.png)
+* All milks require **Neapolitan** to be installed.
+* Made by combining 2 bottles, 2 milks, a sugar, and a flavoring (Strawberries, Chocolate Bar, and Dried Vanilla Pod).
+* All milks provide a small amount of nutrition and saturation.
+* Chocolate Milk provides 40 seconds of Sugar Rush II.
+* Strawberry Milk provides 5 seconds of Regeneration II.
+* Vanilla Milk provides 20 seconds of Vanilla Scent.
