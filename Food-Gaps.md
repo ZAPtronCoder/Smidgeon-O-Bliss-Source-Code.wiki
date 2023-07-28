@@ -4,14 +4,16 @@ I am filling gaps with foods; as in adding little items that tie mods together, 
 The next section will tell you all about the food items.
 ***
 # All foods
-### Cinder Bread
-![](https://cdn.discordapp.com/attachments/1099419600870977746/1134300481108316291/image.png)
+### Cinder Foods
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1134300481108316291/image.png)![](https://cdn.discordapp.com/attachments/1099419600870977746/1134301581857271879/image.png)
 * Requires **Create** to be installed.
-* Made by cooking Cinder Dough. Cinder Dough is made by washing Cinder Flour (from **Create**).
-* Provides a moderate amount of nutrition and saturation, but also gives Hunger II for 15 seconds.
+* Cinder Bread is made by cooking Cinder Dough. Cinder Dough is made by washing Cinder Flour (from **Create**).
+ * Provides a moderate amount of nutrition and saturation, but also gives Hunger II for 15 seconds.
+* Caldera Rolls are made by either spouting 250mb of lava on Cinder Bread, or by crafting a lava bucket with Cinder Bread.
+ * Provides a decent amount of nutrition and saturation, and also gives Fire Resistance and Hunger III for 15 seconds.
 
 ### Caldera Roll
-![](https://cdn.discordapp.com/attachments/1099419600870977746/1134301581857271879/image.png)
+
 * Requires **Create** to be installed.
 * Made by either spouting 250mb of lava on Cinder Bread, or by crafting a lava bucket with Cinder Bread.
 * Provides a decent amount of nutrition and saturation, and also gives Fire Resistance and Hunger III for 15 seconds.
