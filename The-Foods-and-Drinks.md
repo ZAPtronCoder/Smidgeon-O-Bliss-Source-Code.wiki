@@ -43,6 +43,7 @@ The next section will tell you all about the food items.
 * Duality Tea is made by cooking both Soulwood and Runewood leaves, Unholy and Holy Syrups, and `forge:milk`. Provides moderate amounts of nutrition, and also provides 20 seconds of Strength and Regeneration. Requires both **Farmer's Delight** and **Malum** to be installed.
 * Nether Nectar is made by cooking `forge:milk`, Propelpearls, Yellow Tea, and Magma Cream. Provides Fire Resistance and a yellow tea effect (Resistance or Tenacity depending on if **Respiteful** is installed) for 1 minute 30 seconds. Requires **Farmer's Respite** and **Nether's Delight** to be installed.
 * Aloe Tea is made by cooking two Aloe Leaves, Green Tea Leaves, and Sugar. Provides Relief and a green tea effect (Haste or Vitality depending on if **Respiteful** is installed) for 2 minutes. Requires **Farmer's Respite** and **Atmospheric** to be installed.
+* All teas have an alternative **Farmer's Respite** brewing recipe.
 
 ### Misc. Drinks
 > _Includes all other drinks._
