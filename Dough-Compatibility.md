@@ -29,3 +29,5 @@ The cake recipe is based off of the **Create** mod's recipe for cake, but it ext
 * [**Neapolitan**](https://legacy.curseforge.com/minecraft/mc-mods/neapolitan)
 * [**Peculiars**](https://legacy.curseforge.com/minecraft/mc-mods/peculiars)
 * [**Seasonals**](https://legacy.curseforge.com/minecraft/mc-mods/seasonals)
+* Exquisito
+* Collector's Reap
