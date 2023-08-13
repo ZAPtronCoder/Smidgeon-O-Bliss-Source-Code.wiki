@@ -58,7 +58,8 @@ The next section will tell you all about the food items.
 ### Misc. Foods
 > _Includes all other foods._
 
-![](https://cdn.discordapp.com/attachments/1099419600870977746/1134325264315338812/image.png)
+![](https://cdn.discordapp.com/attachments/1099419600870977746/1140205155975966831/image.png)
 * Propelpearl Caviar is made by crafting three Propelpearls and a bowl. Provides moderate nutrition, also provides Fire Resistance for 1 minute. Requires **Nether's Delight** to be installed.
 * Maple Bread is made by crafting a Syrup Bottle with Bread. Provides a moderate amount of nutrition and saturation. Requires **Autumnity** to be installed.
 * Sticky Buns are made by crafting Holy/Unholy Syrup with Bread. Provides a decent amount of nutrition and saturation, also provides either Regeneration or Strength for 10 seconds. Requires **Malum** to be installed.
+* Exotic Fruit Salad is made by crafting 2 Glow Berries, 2 Mulberries, 2 Passionfruit, a Yucca Fruit, and a Bowl. Provides a decent amount of nutrition and saturation, also provides either Regeneration and Spitting for 5 seconds and 30 seconds of Persistence. Requires **Upgrade Aquatic** and **Atmospheric** to be installed.
